@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prabhat Sharma | Angular Developer</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; background: #0f172a; color: white; }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      padding: 20px 50px;
+      background: #020617;
+      position: sticky;
+      top: 0;
+    }
+
+    header h1 { font-size: 20px; }
+
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #94a3b8;
+    }
+
+    nav a:hover { color: white; }
+
+    section { padding: 60px 50px; }
+
+    .hero {
+      text-align: center;
+      padding-top: 100px;
+    }
+
+    .hero h2 {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+
+    .hero p { color: #94a3b8; }
+
+    .btn {
+      margin-top: 20px;
+      padding: 10px 20px;
+      border: none;
+      background: #3b82f6;
+      color: white;
+      cursor: pointer;
+      border-radius: 8px;
+    }
+
+    .btn:hover { background: #2563eb; }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #020617;
+      padding: 20px;
+      border-radius: 12px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Prabhat</h1>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Hi, I'm Prabhat Sharma</h2>
+  <p>Angular Developer | Building Modern Web Apps</p>
+  <button class="btn" onclick="scrollToSection('projects')">View Projects</button>
+</section>
+
+<section id="about">
+  <div class="container">
+    <h2>About Me</h2>
+    <p style="margin-top:10px; color:#94a3b8;">
+      I am a BCA student passionate about frontend development. I specialize in Angular and love building clean and scalable applications.
+    </p>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="container">
+    <h2>Skills</h2>
+    <div class="cards" style="margin-top:20px;">
+      <div class="card">Angular</div>
+      <div class="card">JavaScript</div>
+      <div class="card">TypeScript</div>
+      <div class="card">HTML & CSS</div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="container">
+    <h2>Projects</h2>
+    <div class="cards" style="margin-top:20px;">
+      <div class="card">
+        <h3>Task Manager App</h3>
+        <p style="color:#94a3b8;">CRUD app built using Angular.</p>
+      </div>
+      <div class="card">
+        <h3>Weather App</h3>
+        <p style="color:#94a3b8;">Live weather using API.</p>
+      </div>
+      <div class="card">
+        <h3>Portfolio Website</h3>
+        <p style="color:#94a3b8;">Personal portfolio project.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <h2>Contact</h2>
+    <p style="margin-top:10px; color:#94a3b8;">Email: sharmaprabhat7007@gmail.com</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Prabhat Sharma</p>
+</footer>
+
+<script>
+  function scrollToSection(id) {
+    document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+  }
+</script>
+
+</body>
+</html>
